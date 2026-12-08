@@ -1,15 +1,15 @@
 {
  "user": "brenorlt",
- "fetched_at": "2026-12-06T15:37:31+00:00",
- "total": 2405,
+ "fetched_at": "2026-12-08T18:19:48+00:00",
+ "total": 2421,
  "stats": {
-  "current_streak": 41,
-  "longest_streak": 41,
+  "current_streak": 1,
+  "longest_streak": 42,
   "best_day": {
    "date": "2026-11-18",
    "count": 75
   },
-  "active_days": 227,
+  "active_days": 229,
   "monthly": {
    "2025-12": 0,
    "2026-01": 84,
@@ -23,7 +23,7 @@
    "2026-09": 197,
    "2026-10": 332,
    "2026-11": 419,
-   "2026-12": 61
+   "2026-12": 77
   }
  },
  "days": [
@@ -1849,8 +1849,18 @@
   },
   {
    "date": "2026-12-06",
+   "count": 1,
+   "level": 1
+  },
+  {
+   "date": "2026-12-07",
    "count": 0,
    "level": 0
+  },
+  {
+   "date": "2026-12-08",
+   "count": 15,
+   "level": 2
   }
  ]
 }
